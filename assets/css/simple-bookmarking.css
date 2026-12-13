@@ -1,0 +1,39 @@
+.simple-bookmarking-bar {
+	margin: 1.25em 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.simple-bookmarking-bar .simple-bookmarking-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	text-decoration: none;
+	color: #3c434a;
+	transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.simple-bookmarking-bar .simple-bookmarking-link:hover,
+.simple-bookmarking-bar .simple-bookmarking-link:focus {
+	transform: translateY(-1px);
+}
+
+.simple-bookmarking-bar .simple-bookmarking-link--facebook:hover { color: #1877f2; }
+.simple-bookmarking-bar .simple-bookmarking-link--x:hover { color: #000000; }
+.simple-bookmarking-bar .simple-bookmarking-link--instagram:hover { color: #e4405f; }
+.simple-bookmarking-bar .simple-bookmarking-link--reddit:hover { color: #ff4500; }
+.simple-bookmarking-bar .simple-bookmarking-link--pinterest:hover { color: #bd081c; }
+
+.simple-bookmarking-bar .simple-bookmarking-icon {
+	display: inline-block;
+	vertical-align: middle;
+	width: 20px;
+	height: 20px;
+	border: 0;
+}
+
+.simple-bookmarking-bar .simple-bookmarking-sep {
+	color: #8c8f94;
+}
